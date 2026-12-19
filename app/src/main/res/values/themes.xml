@@ -1,41 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
-    <style
-        name="Theme.KasperStudio"
-        parent="Theme.MaterialComponents.NoActionBar">
-
-        <item name="colorPrimary">
-            @color/royal_blue
-        </item>
-
-        <item name="colorPrimaryVariant">
-            @color/deep_blue
-        </item>
-
-        <item name="colorSecondary">
-            @color/metallic_gold
-        </item>
-
-        <item name="colorSecondaryVariant">
-            @color/bright_gold
-        </item>
-
-        <item name="colorOnPrimary">
-            @color/white
-        </item>
-
-        <item name="colorOnSecondary">
-            @color/midnight
-        </item>
-
-        <item name="android:windowBackground">
-            @color/midnight
-        </item>
-
-        <item name="android:statusBarColor">
-            @color/midnight
-        </item>
-
-        <item name="android:navigationBarColor">
-            @color/midnight
+    <style name="Theme.KasperStudio" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">#071B52</item>
+        <item name="colorPrimaryVariant">#061433</item>
+        <item name="colorSecondary">#D4AF37</item>
+        <item name="colorSecondaryVariant">#FFD978</item>
+        <item name="colorOnPrimary">#F4F8FF</item>
+        <item name="colorOnSecondary">#030712</item>
+        <item name="android:windowBackground">#030712</item>
+        <item name="android:statusBarColor">#030712</item>
+        <item name="android:navigationBarColor">#030712</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:textColorPrimary">#F4F8FF</item>
+        <item name="android:textColorSecondary">#A9BDE2</item>
+        <item name="android:colorAccent">#FFD978</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
