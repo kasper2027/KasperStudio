@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="midnight">#030712</color>
+
+    <color name="royal_blue">#071B52</color>
+
+    <color name="deep_blue">#061433</color>
+
+    <color name="electric_blue">#1264FF</color>
+
+    <color name="ocean_blue">#063B99</color>
+
+    <color name="metallic_gold">#D4AF37</color>
+
+    <color name="bright_gold">#FFD978</color>
+
+    <color name="light_gold">#FFE9A8</color>
+
+    <color name="dark_gold">#946B16</color>
+
+    <color name="white">#F4F8FF</color>
+
+    <color name="secondary_text">#A9BDE2</color>
+
+    <color name="card_background">#0C1D42</color>
+
+    <color name="card_border">#244B91</color>
+
+    <color name="success">#28D99B</color>
+
+    <color name="error">#FF6577</color>
+
+    <color name="transparent">#00000000</color>
+
+</resources>
