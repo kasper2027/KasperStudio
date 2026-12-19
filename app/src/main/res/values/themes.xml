@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style
+        name="Theme.KasperStudio"
+        parent="Theme.MaterialComponents.NoActionBar">
+
+        <item name="colorPrimary">
+            @color/royal_blue
+        </item>
+
+        <item name="colorPrimaryVariant">
+            @color/deep_blue
+        </item>
+
+        <item name="colorSecondary">
+            @color/metallic_gold
+        </item>
+
+        <item name="colorSecondaryVariant">
+            @color/bright_gold
+        </item>
+
+        <item name="colorOnPrimary">
+            @color/white
+        </item>
+
+        <item name="colorOnSecondary">
+            @color/midnight
+        </item>
+
+        <item name="android:windowBackground">
+            @color/midnight
+        </item>
+
+        <item name="android:statusBarColor">
+            @color/midnight
+        </item>
+
+        <item name="android:navigationBarColor">
+            @color/midnight
